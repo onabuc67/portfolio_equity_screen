@@ -1,9 +1,9 @@
 {
   "meta": {
     "pipeline_version": "0.4",
-    "producer_source_commit": "b5453aff3b194be5fb40ff136fefd3d5207e6ae1",
-    "run_utc": "2026-11-27T19:00:10.735768+00:00",
-    "report_date": "2026-11-27",
+    "producer_source_commit": "e115836779903f97dd571886e26254c70559f562",
+    "run_utc": "2026-11-30T22:38:13.832002+00:00",
+    "report_date": "2026-11-30",
     "provider_status": {
       "nasdaq": {
         "source": "https://api.nasdaq.com/api/screener/stocks",
@@ -14,17 +14,17 @@
         "quote_timestamp_anchors": [
           {
             "ticker": "AAPL",
-            "trade_timestamp": "Nov 27, 2026 2:00 PM ET",
-            "trade_date": "2026-11-27",
-            "price_deviation_pct": 0.818,
+            "trade_timestamp": "Nov 30, 2026 5:38 PM ET",
+            "trade_date": "2026-11-30",
+            "price_deviation_pct": 1.364,
             "bulk_price_corrob_3pct": true,
             "source": "https://api.nasdaq.com/api/quote/AAPL/info"
           },
           {
             "ticker": "JPM",
-            "trade_timestamp": "Nov 27, 2026 2:00 PM ET",
-            "trade_date": "2026-11-27",
-            "price_deviation_pct": 2.004,
+            "trade_timestamp": "Nov 30, 2026 5:38 PM ET",
+            "trade_date": "2026-11-30",
+            "price_deviation_pct": 0.026,
             "bulk_price_corrob_3pct": true,
             "source": "https://api.nasdaq.com/api/quote/JPM/info"
           }
@@ -36,33 +36,33 @@
       "sp500_constituents": 503,
       "eligible_pre_sec": {
         "us": 632,
-        "foreign": 266
+        "foreign": 268
       },
       "issuer_errors": 1,
-      "foreign_candidate_pool": 266,
+      "foreign_candidate_pool": 268,
       "foreign_sec_facts_errors": 1,
-      "foreign_missing_valuation": 112,
+      "foreign_missing_valuation": 114,
       "etf_sources": {
         "Nasdaq quote/info": 31
       },
       "etf_failed_samples": []
     },
     "coverage": {
-      "US": 605,
+      "US": 606,
       "INTL": 154,
       "INTL_ETF": 31,
       "US_SECTORS": 11,
       "INTL_COUNTRIES": 18,
-      "issuer_facts_attempted": 898,
-      "issuer_facts_with_valuation": 759,
+      "issuer_facts_attempted": 900,
+      "issuer_facts_with_valuation": 760,
       "etf_quotes_attempted": 31,
-      "nasdaq_quote_asof_date": "2026-11-27",
+      "nasdaq_quote_asof_date": "2026-11-30",
       "etf_quote_asof_range": [
-        "2026-11-27",
-        "2026-11-27"
+        "2026-11-30",
+        "2026-11-30"
       ],
-      "US_MIDCAP": 154,
-      "issuer_metrics_published": 759
+      "US_MIDCAP": 155,
+      "issuer_metrics_published": 760
     },
     "status": "DATA_READY_RESEARCH_PENDING",
     "failures": [],
@@ -89,20 +89,6 @@
   },
   "us_review_queue": [
     {
-      "ticker": "CHTR",
-      "name": "Charter Communications Inc. Class A Common Stock New",
-      "segment": "US",
-      "country": "US",
-      "sector": "Communication Services",
-      "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0001091667",
-      "sec_filed": "2026-01-30",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001091667.json",
-      "annual_pe": 2.92,
-      "fcf_yield": 0.26211
-    },
-    {
       "ticker": "PAGP",
       "name": "Plains GP Holdings L.P. Class A Units representing Limited Partner Interests",
       "segment": "US",
@@ -113,8 +99,22 @@
       "sec_filed": "2026-02-27",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001581990.json",
-      "annual_pe": 2.99,
-      "fcf_yield": 0.45328
+      "annual_pe": 3.01,
+      "fcf_yield": 0.45133
+    },
+    {
+      "ticker": "CHTR",
+      "name": "Charter Communications Inc. Class A Common Stock New",
+      "segment": "US",
+      "country": "US",
+      "sector": "Communication Services",
+      "sector_authority": "S&P500 constituents GICS label",
+      "cik": "0001091667",
+      "sec_filed": "2026-01-30",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001091667.json",
+      "annual_pe": 3.05,
+      "fcf_yield": 0.25086
     },
     {
       "ticker": "CMCSA",
@@ -127,8 +127,8 @@
       "sec_filed": "2026-02-03",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001166691.json",
-      "annual_pe": 4.57,
-      "fcf_yield": 0.23962
+      "annual_pe": 4.63,
+      "fcf_yield": 0.2364
     },
     {
       "ticker": "VSNT",
@@ -141,8 +141,8 @@
       "sec_filed": "2026-03-03",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002067876.json",
-      "annual_pe": 5.18,
-      "fcf_yield": 0.38433
+      "annual_pe": 5.25,
+      "fcf_yield": 0.3796
     },
     {
       "ticker": "CNA",
@@ -155,8 +155,8 @@
       "sec_filed": "2026-02-10",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021175.json",
-      "annual_pe": 10.38,
-      "fcf_yield": 0.18126
+      "annual_pe": 10.31,
+      "fcf_yield": 0.18249
     },
     {
       "ticker": "ALL",
@@ -169,8 +169,8 @@
       "sec_filed": "2026-02-20",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000899051.json",
-      "annual_pe": 6.53,
-      "fcf_yield": 0.14715
+      "annual_pe": 6.56,
+      "fcf_yield": 0.14644
     },
     {
       "ticker": "STT",
@@ -183,8 +183,8 @@
       "sec_filed": "2026-02-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093751.json",
-      "annual_pe": 14.98,
-      "fcf_yield": 0.24585
+      "annual_pe": 15.25,
+      "fcf_yield": 0.24146
     },
     {
       "ticker": "HIG",
@@ -197,8 +197,8 @@
       "sec_filed": "2026-02-20",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874766.json",
-      "annual_pe": 9.75,
-      "fcf_yield": 0.1538
+      "annual_pe": 9.73,
+      "fcf_yield": 0.15406
     },
     {
       "ticker": "PAA",
@@ -211,22 +211,8 @@
       "sec_filed": "2026-02-27",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070423.json",
-      "annual_pe": 9.41,
-      "fcf_yield": 0.13771
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation Common Stock",
-      "segment": "US",
-      "country": "US",
-      "sector": "Information Technology",
-      "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0002023554",
-      "sec_filed": "2026-08-17",
-      "sec_period_end": "2026-07-03",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
-      "annual_pe": 8.25,
-      "fcf_yield": 0.12193
+      "annual_pe": 9.47,
+      "fcf_yield": 0.1369
     },
     {
       "ticker": "CNX",
@@ -239,22 +225,22 @@
       "sec_filed": "2026-02-10",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070412.json",
-      "annual_pe": 8.12,
-      "fcf_yield": 0.10391
+      "annual_pe": 8.18,
+      "fcf_yield": 0.10311
     },
     {
-      "ticker": "CF",
-      "name": "CF Industries Holdings Inc. Common Stock",
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation Common Stock",
       "segment": "US",
       "country": "US",
-      "sector": "Materials",
+      "sector": "Information Technology",
       "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0001324404",
-      "sec_filed": "2026-02-25",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324404.json",
+      "cik": "0002023554",
+      "sec_filed": "2026-08-17",
+      "sec_period_end": "2026-07-03",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
       "annual_pe": 9.56,
-      "fcf_yield": 0.1048
+      "fcf_yield": 0.10515
     },
     {
       "ticker": "INGR",
@@ -267,22 +253,8 @@
       "sec_filed": "2026-02-17",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046257.json",
-      "annual_pe": 7.74,
-      "fcf_yield": 0.08973
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron Technology Inc. Common Stock",
-      "segment": "US",
-      "country": "US",
-      "sector": "Information Technology",
-      "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0000723125",
-      "sec_filed": "2026-10-09",
-      "sec_period_end": "2026-09-03",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-      "annual_pe": 8.02,
-      "fcf_yield": 0.08657
+      "annual_pe": 7.79,
+      "fcf_yield": 0.08915
     },
     {
       "ticker": "SFM",
@@ -295,8 +267,36 @@
       "sec_filed": "2026-02-19",
       "sec_period_end": "2025-12-28",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001575515.json",
-      "annual_pe": 9.39,
-      "fcf_yield": 0.09511
+      "annual_pe": 9.05,
+      "fcf_yield": 0.09872
+    },
+    {
+      "ticker": "CF",
+      "name": "CF Industries Holdings Inc. Common Stock",
+      "segment": "US",
+      "country": "US",
+      "sector": "Materials",
+      "sector_authority": "S&P500 constituents GICS label",
+      "cik": "0001324404",
+      "sec_filed": "2026-02-25",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001324404.json",
+      "annual_pe": 9.72,
+      "fcf_yield": 0.10313
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors Company Common Stock",
+      "segment": "US",
+      "country": "US",
+      "sector": "Consumer Discretionary",
+      "sector_authority": "S&P500 constituents GICS label",
+      "cik": "0001467858",
+      "sec_filed": "2026-01-27",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
+      "annual_pe": 22.6,
+      "fcf_yield": 0.24438
     }
   ],
   "foreign_review_queue": [
@@ -311,8 +311,8 @@
       "sec_filed": "2026-04-23",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001595761.json",
-      "annual_pe": 2.73,
-      "fcf_yield": 0.37857
+      "annual_pe": 2.72,
+      "fcf_yield": 0.38005
     },
     {
       "ticker": "TLK",
@@ -325,8 +325,8 @@
       "sec_filed": "2025-04-28",
       "sec_period_end": "2024-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001001807.json",
-      "annual_pe": 5.79,
-      "fcf_yield": 0.20017
+      "annual_pe": 5.88,
+      "fcf_yield": 0.19708
     },
     {
       "ticker": "VIPS",
@@ -339,8 +339,8 @@
       "sec_filed": "2026-04-16",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001529192.json",
-      "annual_pe": 5.89,
-      "fcf_yield": 0.1252
+      "annual_pe": 5.99,
+      "fcf_yield": 0.1233
     },
     {
       "ticker": "NICE",
@@ -353,8 +353,8 @@
       "sec_filed": "2026-02-26",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001003935.json",
-      "annual_pe": 8.94,
-      "fcf_yield": 0.12744
+      "annual_pe": 8.77,
+      "fcf_yield": 0.13003
     },
     {
       "ticker": "KGC",
@@ -367,8 +367,8 @@
       "sec_filed": "2026-03-26",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000701818.json",
-      "annual_pe": 8.79,
-      "fcf_yield": 0.11822
+      "annual_pe": 9.4,
+      "fcf_yield": 0.11057
     },
     {
       "ticker": "TCOM",
@@ -381,22 +381,8 @@
       "sec_filed": "2026-04-28",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001269238.json",
-      "annual_pe": 5.39,
-      "fcf_yield": 0.07556
-    },
-    {
-      "ticker": "MRX",
-      "name": "Marex Group Limited Ordinary Shares",
-      "segment": "INTL",
-      "country": "GB",
-      "sector": "Financials",
-      "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0001997464",
-      "sec_filed": "2026-03-25",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001997464.json",
-      "annual_pe": 14.34,
-      "fcf_yield": 0.14836
+      "annual_pe": 5.37,
+      "fcf_yield": 0.07591
     },
     {
       "ticker": "JOYY",
@@ -409,8 +395,22 @@
       "sec_filed": "2026-04-28",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001530238.json",
-      "annual_pe": 1.83,
-      "fcf_yield": 0.04151
+      "annual_pe": 1.82,
+      "fcf_yield": 0.04169
+    },
+    {
+      "ticker": "MRX",
+      "name": "Marex Group Limited Ordinary Shares",
+      "segment": "INTL",
+      "country": "GB",
+      "sector": "Financials",
+      "sector_authority": "Nasdaq indicative vendor mapping",
+      "cik": "0001997464",
+      "sec_filed": "2026-03-25",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001997464.json",
+      "annual_pe": 14.95,
+      "fcf_yield": 0.14224
     },
     {
       "ticker": "JBS",
@@ -423,8 +423,8 @@
       "sec_filed": "2026-03-25",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001791942.json",
-      "annual_pe": 5.87,
-      "fcf_yield": 0.06365
+      "annual_pe": 5.96,
+      "fcf_yield": 0.06262
     },
     {
       "ticker": "TAL",
@@ -437,22 +437,8 @@
       "sec_filed": "2026-06-12",
       "sec_period_end": "2026-02-28",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001499620.json",
-      "annual_pe": 10.42,
-      "fcf_yield": 0.09191
-    },
-    {
-      "ticker": "B",
-      "name": "Barrick Mining Corporation Common Shares",
-      "segment": "INTL",
-      "country": "CA",
-      "sector": "Materials",
-      "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0000756894",
-      "sec_filed": "2026-02-27",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000756894.json",
-      "annual_pe": 7.86,
-      "fcf_yield": 0.06877
+      "annual_pe": 10.61,
+      "fcf_yield": 0.09028
     },
     {
       "ticker": "HSBC",
@@ -465,36 +451,22 @@
       "sec_filed": "2026-02-26",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001089113.json",
-      "annual_pe": 12.15,
-      "fcf_yield": 0.10077
+      "annual_pe": 12.37,
+      "fcf_yield": 0.09896
     },
     {
-      "ticker": "IAG",
-      "name": "Iamgold Corporation Ordinary Shares",
+      "ticker": "B",
+      "name": "Barrick Mining Corporation Common Shares",
       "segment": "INTL",
       "country": "CA",
       "sector": "Materials",
       "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0001203464",
-      "sec_filed": "2026-02-18",
+      "cik": "0000756894",
+      "sec_filed": "2026-02-27",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001203464.json",
-      "annual_pe": 12.39,
-      "fcf_yield": 0.09362
-    },
-    {
-      "ticker": "GTX",
-      "name": "Garrett Motion Inc. Common Stock",
-      "segment": "INTL",
-      "country": "CH",
-      "sector": "Consumer Discretionary",
-      "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0001735707",
-      "sec_filed": "2026-02-19",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001735707.json",
-      "annual_pe": 12.26,
-      "fcf_yield": 0.08976
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000756894.json",
+      "annual_pe": 8.33,
+      "fcf_yield": 0.06494
     },
     {
       "ticker": "MGA",
@@ -507,8 +479,36 @@
       "sec_filed": "2026-03-27",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000749098.json",
-      "annual_pe": 18.5,
-      "fcf_yield": 0.13991
+      "annual_pe": 18.38,
+      "fcf_yield": 0.14078
+    },
+    {
+      "ticker": "ALV",
+      "name": "Autoliv Inc. Common Stock",
+      "segment": "INTL",
+      "country": "SE",
+      "sector": "Consumer Discretionary",
+      "sector_authority": "Nasdaq indicative vendor mapping",
+      "cik": "0001034670",
+      "sec_filed": "2026-02-19",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001034670.json",
+      "annual_pe": 11.73,
+      "fcf_yield": 0.08297
+    },
+    {
+      "ticker": "GTX",
+      "name": "Garrett Motion Inc. Common Stock",
+      "segment": "INTL",
+      "country": "CH",
+      "sector": "Consumer Discretionary",
+      "sector_authority": "Nasdaq indicative vendor mapping",
+      "cik": "0001735707",
+      "sec_filed": "2026-02-19",
+      "sec_period_end": "2025-12-31",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001735707.json",
+      "annual_pe": 12.47,
+      "fcf_yield": 0.08821
     }
   ],
   "us_challenger_queue": [
@@ -523,23 +523,23 @@
       "sec_filed": "2026-02-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000927628.json",
-      "annual_pe": 44.78,
-      "fcf_yield": 0.23796,
+      "annual_pe": 45.42,
+      "fcf_yield": 0.23464,
       "discovery_lane": "cash_generation_proxy"
     },
     {
-      "ticker": "EXE",
-      "name": "Expand Energy Corporation Common Stock",
+      "ticker": "MU",
+      "name": "Micron Technology Inc. Common Stock",
       "segment": "US",
       "country": "US",
-      "sector": "Energy",
+      "sector": "Information Technology",
       "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0000895126",
-      "sec_filed": "2026-02-18",
-      "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895126.json",
-      "annual_pe": 11.02,
-      "fcf_yield": 0.09177,
+      "cik": "0000723125",
+      "sec_filed": "2026-10-09",
+      "sec_period_end": "2026-09-03",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+      "annual_pe": 8.62,
+      "fcf_yield": 0.08046,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -553,8 +553,8 @@
       "sec_filed": "2026-02-05",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001014473.json",
-      "annual_pe": 34.71,
-      "fcf_yield": 0.03728,
+      "annual_pe": 34.78,
+      "fcf_yield": 0.03719,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
@@ -568,8 +568,8 @@
       "sec_filed": "2026-04-15",
       "sec_period_end": "2026-02-28",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001170010.json",
-      "annual_pe": 29.68,
-      "fcf_yield": 0.16935,
+      "annual_pe": 30.06,
+      "fcf_yield": 0.1672,
       "discovery_lane": "midcap_alternative"
     },
     {
@@ -583,8 +583,8 @@
       "sec_filed": "2026-02-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000798354.json",
-      "annual_pe": 9.11,
-      "fcf_yield": 0.13516,
+      "annual_pe": 9.37,
+      "fcf_yield": 0.13141,
       "discovery_lane": "alternative_valuation"
     },
     {
@@ -598,23 +598,23 @@
       "sec_filed": "2026-02-17",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000007084.json",
-      "annual_pe": 29.45,
-      "fcf_yield": 0.13244,
+      "annual_pe": 29.96,
+      "fcf_yield": 0.13015,
       "discovery_lane": "cash_generation_proxy"
     },
     {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets Inc. Common Stock",
+      "ticker": "IONQ",
+      "name": "IonQ Inc. Common Stock",
       "segment": "US",
-      "country": "US-listed",
-      "sector": "Financials",
-      "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0001374310",
-      "sec_filed": "2026-02-20",
+      "country": "US",
+      "sector": "Information Technology",
+      "sector_authority": "Nasdaq indicative mapping; verify GICS",
+      "cik": "0001824920",
+      "sec_filed": "2026-02-25",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001374310.json",
-      "annual_pe": 35.77,
-      "fcf_yield": 0.04274,
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001824920.json",
+      "annual_pe": null,
+      "fcf_yield": -0.02591,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -628,8 +628,8 @@
       "sec_filed": "2026-02-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097210.json",
-      "annual_pe": 59.78,
-      "fcf_yield": 0.0136,
+      "annual_pe": 62.83,
+      "fcf_yield": 0.01294,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
@@ -644,7 +644,7 @@
       "sec_period_end": "2026-05-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023217.json",
       "annual_pe": null,
-      "fcf_yield": 0.13099,
+      "fcf_yield": 0.13209,
       "discovery_lane": "midcap_alternative"
     },
     {
@@ -658,8 +658,8 @@
       "sec_filed": "2026-02-03",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001633917.json",
-      "annual_pe": 9.18,
-      "fcf_yield": 0.11587,
+      "annual_pe": 9.39,
+      "fcf_yield": 0.11326,
       "discovery_lane": "alternative_valuation"
     },
     {
@@ -674,37 +674,37 @@
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001071739.json",
       "annual_pe": null,
-      "fcf_yield": 0.13478,
+      "fcf_yield": 0.13257,
       "discovery_lane": "cash_generation_proxy"
     },
     {
-      "ticker": "BBIO",
-      "name": "BridgeBio Pharma Inc. Common Stock",
+      "ticker": "EXE",
+      "name": "Expand Energy Corporation Common Stock",
       "segment": "US",
       "country": "US",
-      "sector": "Health Care",
-      "sector_authority": "Nasdaq indicative mapping; verify GICS",
-      "cik": "0001743881",
-      "sec_filed": "2026-02-24",
+      "sector": "Energy",
+      "sector_authority": "S&P500 constituents GICS label",
+      "cik": "0000895126",
+      "sec_filed": "2026-02-18",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001743881.json",
-      "annual_pe": null,
-      "fcf_yield": -0.02556,
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000895126.json",
+      "annual_pe": 11.1,
+      "fcf_yield": 0.09105,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
-      "ticker": "SAIL",
-      "name": "SailPoint Inc. Common Stock",
+      "ticker": "POWL",
+      "name": "Powell Industries Inc. Common Stock",
       "segment": "US",
       "country": "US",
-      "sector": "Information Technology",
+      "sector": "Energy",
       "sector_authority": "Nasdaq indicative mapping; verify GICS",
-      "cik": "0002030781",
-      "sec_filed": "2026-03-19",
-      "sec_period_end": "2026-01-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002030781.json",
-      "annual_pe": null,
-      "fcf_yield": 0.00495,
+      "cik": "0000080420",
+      "sec_filed": "2026-11-17",
+      "sec_period_end": "2026-09-30",
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080420.json",
+      "annual_pe": 26.16,
+      "fcf_yield": 0.07182,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
@@ -718,23 +718,23 @@
       "sec_filed": "2026-02-17",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001316835.json",
-      "annual_pe": 15.11,
-      "fcf_yield": 0.12979,
+      "annual_pe": 15.32,
+      "fcf_yield": 0.12802,
       "discovery_lane": "midcap_alternative"
     },
     {
-      "ticker": "GM",
-      "name": "General Motors Company Common Stock",
+      "ticker": "NTRS",
+      "name": "Northern Trust Corporation Common Stock",
       "segment": "US",
       "country": "US",
-      "sector": "Consumer Discretionary",
+      "sector": "Financials",
       "sector_authority": "S&P500 constituents GICS label",
-      "cik": "0001467858",
-      "sec_filed": "2026-01-27",
+      "cik": "0000073124",
+      "sec_filed": "2026-02-24",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467858.json",
-      "annual_pe": 22.28,
-      "fcf_yield": 0.24791,
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000073124.json",
+      "annual_pe": 17.66,
+      "fcf_yield": 0.17799,
       "discovery_lane": "alternative_valuation"
     }
   ],
@@ -750,8 +750,8 @@
       "sec_filed": "2026-06-25",
       "sec_period_end": "2026-03-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002099039.json",
-      "annual_pe": 28.77,
-      "fcf_yield": 0.52518,
+      "annual_pe": 29.09,
+      "fcf_yield": 0.51939,
       "discovery_lane": "cash_generation_proxy"
     },
     {
@@ -765,8 +765,8 @@
       "sec_filed": "2026-04-30",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
-      "annual_pe": 301.74,
-      "fcf_yield": -0.14788,
+      "annual_pe": 317.61,
+      "fcf_yield": -0.14049,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -780,8 +780,8 @@
       "sec_filed": "2026-04-24",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001861737.json",
-      "annual_pe": 31.21,
-      "fcf_yield": -0.01414,
+      "annual_pe": 33.25,
+      "fcf_yield": -0.01327,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
@@ -795,8 +795,8 @@
       "sec_filed": "2026-04-15",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001110646.json",
-      "annual_pe": 13.37,
-      "fcf_yield": 0.10677,
+      "annual_pe": 13.7,
+      "fcf_yield": 0.10418,
       "discovery_lane": "alternative_valuation"
     },
     {
@@ -810,8 +810,8 @@
       "sec_filed": "2026-04-16",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001723690.json",
-      "annual_pe": 27.9,
-      "fcf_yield": 0.19922,
+      "annual_pe": 29.78,
+      "fcf_yield": 0.18665,
       "discovery_lane": "cash_generation_proxy"
     },
     {
@@ -826,7 +826,7 @@
       "sec_period_end": "2025-06-30",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001345099.json",
       "annual_pe": null,
-      "fcf_yield": -0.03353,
+      "fcf_yield": -0.03287,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -840,23 +840,23 @@
       "sec_filed": "2026-03-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001109138.json",
-      "annual_pe": 87.8,
-      "fcf_yield": 0.02862,
+      "annual_pe": 91.02,
+      "fcf_yield": 0.02761,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
-      "ticker": "ALV",
-      "name": "Autoliv Inc. Common Stock",
+      "ticker": "CHA",
+      "name": "Chagee Holdings Limited American Depositary Shares",
       "segment": "INTL",
-      "country": "SE",
+      "country": "CN",
       "sector": "Consumer Discretionary",
       "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0001034670",
-      "sec_filed": "2026-02-19",
+      "cik": "0002013649",
+      "sec_filed": "2026-04-29",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001034670.json",
-      "annual_pe": 11.73,
-      "fcf_yield": 0.08292,
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002013649.json",
+      "annual_pe": 12.05,
+      "fcf_yield": 0.0858,
       "discovery_lane": "alternative_valuation"
     },
     {
@@ -871,7 +871,7 @@
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001451505.json",
       "annual_pe": null,
-      "fcf_yield": 0.11165,
+      "fcf_yield": 0.10925,
       "discovery_lane": "cash_generation_proxy"
     },
     {
@@ -885,8 +885,8 @@
       "sec_filed": "2026-03-19",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001697862.json",
-      "annual_pe": 47.12,
-      "fcf_yield": 0.01115,
+      "annual_pe": 47.77,
+      "fcf_yield": 0.011,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -900,23 +900,23 @@
       "sec_filed": "2026-02-26",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001567094.json",
-      "annual_pe": 28.77,
+      "annual_pe": 30.03,
       "fcf_yield": null,
       "discovery_lane": "balance_sheet_proxy"
     },
     {
-      "ticker": "CHA",
-      "name": "Chagee Holdings Limited American Depositary Shares",
+      "ticker": "OVV",
+      "name": "Ovintiv Inc. (DE)",
       "segment": "INTL",
-      "country": "CN",
-      "sector": "Consumer Discretionary",
+      "country": "CA",
+      "sector": "Energy",
       "sector_authority": "Nasdaq indicative vendor mapping",
-      "cik": "0002013649",
-      "sec_filed": "2026-04-29",
+      "cik": "0001792580",
+      "sec_filed": "2026-02-23",
       "sec_period_end": "2025-12-31",
-      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002013649.json",
-      "annual_pe": 12.11,
-      "fcf_yield": 0.0854,
+      "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792580.json",
+      "annual_pe": 13.35,
+      "fcf_yield": 0.09078,
       "discovery_lane": "alternative_valuation"
     },
     {
@@ -930,8 +930,8 @@
       "sec_filed": "2025-07-14",
       "sec_period_end": "2025-03-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001144967.json",
-      "annual_pe": 18.1,
-      "fcf_yield": 0.0909,
+      "annual_pe": 18.23,
+      "fcf_yield": 0.09023,
       "discovery_lane": "cash_generation_proxy"
     },
     {
@@ -945,8 +945,8 @@
       "sec_filed": "2026-03-31",
       "sec_period_end": "2025-12-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001308648.json",
-      "annual_pe": 26.22,
-      "fcf_yield": 0.08386,
+      "annual_pe": 28.84,
+      "fcf_yield": 0.07625,
       "discovery_lane": "revenue_growth_proxy"
     },
     {
@@ -960,165 +960,165 @@
       "sec_filed": "2026-03-11",
       "sec_period_end": "2026-01-31",
       "sec_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050140.json",
-      "annual_pe": 47.99,
-      "fcf_yield": 0.03315,
+      "annual_pe": 48.18,
+      "fcf_yield": 0.03302,
       "discovery_lane": "balance_sheet_proxy"
     }
   ],
   "international_etfs": [
     {
       "ticker": "VEA",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/VEA/info?assetclass=etf"
     },
     {
       "ticker": "VWO",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/VWO/info?assetclass=etf"
     },
     {
       "ticker": "VGK",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/VGK/info?assetclass=etf"
     },
     {
       "ticker": "VPL",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/VPL/info?assetclass=etf"
     },
     {
       "ticker": "EWJ",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWJ/info?assetclass=etf"
     },
     {
       "ticker": "EWG",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWG/info?assetclass=etf"
     },
     {
       "ticker": "EWU",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWU/info?assetclass=etf"
     },
     {
       "ticker": "EWC",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWC/info?assetclass=etf"
     },
     {
       "ticker": "EWA",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWA/info?assetclass=etf"
     },
     {
       "ticker": "EEM",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EEM/info?assetclass=etf"
     },
     {
       "ticker": "IEMG",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/IEMG/info?assetclass=etf"
     },
     {
       "ticker": "VXUS",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/VXUS/info?assetclass=etf"
     },
     {
       "ticker": "IXUS",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/IXUS/info?assetclass=etf"
     },
     {
       "ticker": "ACWX",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/ACWX/info?assetclass=etf"
     },
     {
       "ticker": "EFV",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EFV/info?assetclass=etf"
     },
     {
       "ticker": "EWY",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWY/info?assetclass=etf"
     },
     {
       "ticker": "EWT",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWT/info?assetclass=etf"
     },
     {
       "ticker": "EWZ",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWZ/info?assetclass=etf"
     },
     {
       "ticker": "EWW",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWW/info?assetclass=etf"
     },
     {
       "ticker": "INDA",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/INDA/info?assetclass=etf"
     },
     {
       "ticker": "FXI",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/FXI/info?assetclass=etf"
     },
     {
       "ticker": "MCHI",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/MCHI/info?assetclass=etf"
     },
     {
       "ticker": "SPEM",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/SPEM/info?assetclass=etf"
     },
     {
       "ticker": "SCHE",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/SCHE/info?assetclass=etf"
     },
     {
       "ticker": "AVDE",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/AVDE/info?assetclass=etf"
     },
     {
       "ticker": "AVEM",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/AVEM/info?assetclass=etf"
     },
     {
       "ticker": "EWI",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWI/info?assetclass=etf"
     },
     {
       "ticker": "EWL",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWL/info?assetclass=etf"
     },
     {
       "ticker": "EWN",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWN/info?assetclass=etf"
     },
     {
       "ticker": "EWP",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EWP/info?assetclass=etf"
     },
     {
       "ticker": "EZA",
-      "quote_asof_date": "2026-11-27",
+      "quote_asof_date": "2026-11-30",
       "source_url": "https://api.nasdaq.com/api/quote/EZA/info?assetclass=etf"
     }
   ],
