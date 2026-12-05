@@ -1,7 +1,7 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "db685cf2a562143c8bb6e5163cd360c4e310384c",
-  "run_utc": "2026-12-04T18:00:11.893708+00:00",
+  "producer_source_commit": "7d07ec415e9b4e527da925cbad899728bf90d395",
+  "run_utc": "2026-12-05T00:59:37.516189+00:00",
   "report_date": "2026-12-04",
   "provider_status": {
     "nasdaq": {
@@ -13,17 +13,17 @@
       "quote_timestamp_anchors": [
         {
           "ticker": "AAPL",
-          "trade_timestamp": "Dec 4, 2026 1:00 PM ET",
+          "trade_timestamp": "Dec 4, 2026 7:59 PM ET",
           "trade_date": "2026-12-04",
-          "price_deviation_pct": 0.01,
+          "price_deviation_pct": 0.509,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/AAPL/info"
         },
         {
           "ticker": "JPM",
-          "trade_timestamp": "Dec 4, 2026 1:00 PM ET",
+          "trade_timestamp": "Dec 4, 2026 7:59 PM ET",
           "trade_date": "2026-12-04",
-          "price_deviation_pct": 0.752,
+          "price_deviation_pct": 1.039,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/JPM/info"
         }
