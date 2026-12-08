@@ -1,29 +1,29 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "c2e819d43412212160bac1affd15ee508d7ea290",
-  "run_utc": "2026-12-07T22:54:08.127037+00:00",
-  "report_date": "2026-12-07",
+  "producer_source_commit": "eb2269f47b15bf6a3450709aa011240648ac79c7",
+  "run_utc": "2026-12-08T21:23:50.183181+00:00",
+  "report_date": "2026-12-08",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
-      "fetched_rows": 7330,
+      "fetched_rows": 7329,
       "reported_total": null,
       "pages": 1,
       "quote_date_provenance": "Nasdaq quote/info DATE corroboration only; bulk rows have NO verified individual trade date",
       "quote_timestamp_anchors": [
         {
           "ticker": "AAPL",
-          "trade_timestamp": "Dec 7, 2026 5:54 PM ET",
-          "trade_date": "2026-12-07",
-          "price_deviation_pct": 1.001,
+          "trade_timestamp": "Dec 8, 2026 4:23 PM ET",
+          "trade_date": "2026-12-08",
+          "price_deviation_pct": 1.03,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/AAPL/info"
         },
         {
           "ticker": "JPM",
-          "trade_timestamp": "Dec 7, 2026 5:54 PM ET",
-          "trade_date": "2026-12-07",
-          "price_deviation_pct": 0.803,
+          "trade_timestamp": "Dec 8, 2026 4:23 PM ET",
+          "trade_date": "2026-12-08",
+          "price_deviation_pct": 1.045,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/JPM/info"
         }
@@ -34,7 +34,7 @@
     },
     "sp500_constituents": 503,
     "eligible_pre_sec": {
-      "us": 633,
+      "us": 634,
       "foreign": 270
     },
     "issuer_errors": 1,
@@ -52,13 +52,13 @@
     "INTL_ETF": 31,
     "US_SECTORS": 11,
     "INTL_COUNTRIES": 18,
-    "issuer_facts_attempted": 903,
+    "issuer_facts_attempted": 904,
     "issuer_facts_with_valuation": 758,
     "etf_quotes_attempted": 31,
-    "nasdaq_quote_asof_date": "2026-12-07",
+    "nasdaq_quote_asof_date": "2026-12-08",
     "etf_quote_asof_range": [
-      "2026-12-07",
-      "2026-12-07"
+      "2026-12-08",
+      "2026-12-08"
     ],
     "US_MIDCAP": 153,
     "issuer_metrics_published": 758
