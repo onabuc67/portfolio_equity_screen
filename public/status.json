@@ -1,8 +1,8 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "eb2269f47b15bf6a3450709aa011240648ac79c7",
-  "run_utc": "2026-12-08T21:23:50.183181+00:00",
-  "report_date": "2026-12-08",
+  "producer_source_commit": "13aae8d69cf467203c079755b252370d21177bb1",
+  "run_utc": "2026-12-10T00:07:58.634378+00:00",
+  "report_date": "2026-12-09",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
@@ -13,17 +13,17 @@
       "quote_timestamp_anchors": [
         {
           "ticker": "AAPL",
-          "trade_timestamp": "Dec 8, 2026 4:23 PM ET",
-          "trade_date": "2026-12-08",
-          "price_deviation_pct": 1.03,
+          "trade_timestamp": "Dec 9, 2026 7:08 PM ET",
+          "trade_date": "2026-12-09",
+          "price_deviation_pct": 1.138,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/AAPL/info"
         },
         {
           "ticker": "JPM",
-          "trade_timestamp": "Dec 8, 2026 4:23 PM ET",
-          "trade_date": "2026-12-08",
-          "price_deviation_pct": 1.045,
+          "trade_timestamp": "Dec 9, 2026 7:08 PM ET",
+          "trade_date": "2026-12-09",
+          "price_deviation_pct": 0.632,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/JPM/info"
         }
@@ -34,12 +34,12 @@
     },
     "sp500_constituents": 503,
     "eligible_pre_sec": {
-      "us": 634,
-      "foreign": 270
+      "us": 633,
+      "foreign": 271
     },
-    "issuer_errors": 1,
-    "foreign_candidate_pool": 270,
-    "foreign_sec_facts_errors": 1,
+    "issuer_errors": 2,
+    "foreign_candidate_pool": 271,
+    "foreign_sec_facts_errors": 2,
     "foreign_missing_valuation": 116,
     "etf_sources": {
       "Nasdaq quote/info": 31
@@ -47,21 +47,21 @@
     "etf_failed_samples": []
   },
   "coverage": {
-    "US": 604,
-    "INTL": 154,
+    "US": 606,
+    "INTL": 155,
     "INTL_ETF": 31,
     "US_SECTORS": 11,
     "INTL_COUNTRIES": 18,
     "issuer_facts_attempted": 904,
-    "issuer_facts_with_valuation": 758,
+    "issuer_facts_with_valuation": 761,
     "etf_quotes_attempted": 31,
-    "nasdaq_quote_asof_date": "2026-12-08",
+    "nasdaq_quote_asof_date": "2026-12-09",
     "etf_quote_asof_range": [
-      "2026-12-08",
-      "2026-12-08"
+      "2026-12-09",
+      "2026-12-09"
     ],
-    "US_MIDCAP": 153,
-    "issuer_metrics_published": 758
+    "US_MIDCAP": 154,
+    "issuer_metrics_published": 761
   },
   "status": "DATA_READY_RESEARCH_PENDING",
   "failures": [],
