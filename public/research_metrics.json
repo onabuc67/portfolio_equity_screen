@@ -1,23 +1,23 @@
 {
   "schema_version": "1.1-index",
   "meta": {
-    "run_utc": "2026-12-16T04:20:48.819325+00:00",
-    "producer_source_commit": "8052839fb87a9dccbbaa834f07e64864f9f6d0fb",
-    "report_date": "2026-12-15",
+    "run_utc": "2026-12-16T19:28:09.641683+00:00",
+    "producer_source_commit": "2e6bae1c8afa5f4e30a50ca572c86cc86e40a6d3",
+    "report_date": "2026-12-16",
     "status": "DATA_READY_RESEARCH_PENDING",
     "coverage": {
       "US": 604,
       "INTL": 153,
-      "INTL_ETF": 24,
+      "INTL_ETF": 31,
       "US_SECTORS": 11,
       "INTL_COUNTRIES": 18,
       "issuer_facts_attempted": 903,
       "issuer_facts_with_valuation": 757,
       "etf_quotes_attempted": 31,
-      "nasdaq_quote_asof_date": "2026-12-15",
+      "nasdaq_quote_asof_date": "2026-12-16",
       "etf_quote_asof_range": [
-        "2026-12-15",
-        "2026-12-15"
+        "2026-12-16",
+        "2026-12-16"
       ],
       "US_MIDCAP": 153,
       "issuer_metrics_published": 757
@@ -26,7 +26,7 @@
   "provenance": {
     "sec_annual_facts": "https://data.sec.gov/api/xbrl/companyfacts/",
     "nasdaq_bulk_market_source": "https://api.nasdaq.com/api/screener/stocks",
-    "nasdaq_bulk_quote_date": "2026-12-15",
+    "nasdaq_bulk_quote_date": "2026-12-16",
     "individual_row_timestamps_verified": false,
     "raw_vendor_quotes_published": false,
     "vendor_cap_sec_ratio_caveat": "Preliminary vendor-market-cap divided by SEC annual earnings/cash flow; periods differ; independently validate finalist quotes",
@@ -85,7 +85,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-27",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -131,7 +131,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-01-30",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -175,7 +175,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-03",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -219,7 +219,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-03",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -263,7 +263,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-10",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -310,7 +310,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -356,7 +356,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-20",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -403,7 +403,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-20",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -450,7 +450,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-27",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -496,7 +496,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-10",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -540,7 +540,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -586,7 +586,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-11-28",
         "sec_filed": "2026-01-15",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -630,7 +630,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-17",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -676,7 +676,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-28",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -720,7 +720,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-07-03",
         "sec_filed": "2026-08-17",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -766,7 +766,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-23",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -812,7 +812,7 @@
       "data_quality": {
         "sec_annual_period_end": "2024-12-31",
         "sec_filed": "2025-04-28",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -859,7 +859,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-16",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -905,7 +905,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-26",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -949,7 +949,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-26",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -996,7 +996,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1043,7 +1043,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-28",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1089,7 +1089,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-28",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1133,7 +1133,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-26",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1180,7 +1180,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-23",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1227,7 +1227,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-02-28",
         "sec_filed": "2026-06-12",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1271,7 +1271,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-27",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1318,7 +1318,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-27",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1365,7 +1365,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1412,7 +1412,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1461,7 +1461,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1508,7 +1508,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-09-03",
         "sec_filed": "2026-10-09",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1553,7 +1553,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-05",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1600,7 +1600,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-02-28",
         "sec_filed": "2026-04-15",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1647,7 +1647,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1695,7 +1695,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-05-31",
         "sec_filed": "2026-07-15",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1742,7 +1742,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1789,7 +1789,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1836,7 +1836,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-27",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1881,7 +1881,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-24",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1929,7 +1929,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-17",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -1976,7 +1976,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-12",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2023,7 +2023,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-09-30",
         "sec_filed": "2026-11-17",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2068,7 +2068,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-08-02",
         "sec_filed": "2026-09-24",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2115,7 +2115,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-03",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2164,7 +2164,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-03-31",
         "sec_filed": "2026-06-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2209,7 +2209,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-30",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2254,7 +2254,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-24",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2302,7 +2302,7 @@
       "data_quality": {
         "sec_annual_period_end": "2026-05-31",
         "sec_filed": "2026-09-22",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2349,7 +2349,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-16",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2396,7 +2396,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-09-30",
         "sec_filed": "2026-02-03",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2444,7 +2444,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-24",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2489,7 +2489,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-04-15",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2534,7 +2534,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-03-31",
         "sec_filed": "2025-07-14",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2582,7 +2582,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-06-30",
         "sec_filed": "2025-08-29",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2632,7 +2632,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2679,7 +2679,7 @@
       "data_quality": {
         "sec_annual_period_end": "2024-12-31",
         "sec_filed": "2025-04-25",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2728,7 +2728,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2773,7 +2773,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-03-19",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2820,7 +2820,7 @@
       "data_quality": {
         "sec_annual_period_end": "2025-12-31",
         "sec_filed": "2026-02-26",
-        "bulk_market_session_date": "2026-12-15",
+        "bulk_market_session_date": "2026-12-16",
         "individual_quote_timestamp_verified": false,
         "current_quarter_validated": false,
         "normalized_earnings_validated": false,
@@ -2835,123 +2835,158 @@
   ],
   "international_etfs": [
     {
+      "ticker": "VEA",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VEA/info?assetclass=etf"
+    },
+    {
+      "ticker": "VWO",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VWO/info?assetclass=etf"
+    },
+    {
+      "ticker": "VGK",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VGK/info?assetclass=etf"
+    },
+    {
       "ticker": "VPL",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/VPL/info?assetclass=etf"
     },
     {
+      "ticker": "EWJ",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/EWJ/info?assetclass=etf"
+    },
+    {
       "ticker": "EWG",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWG/info?assetclass=etf"
     },
     {
       "ticker": "EWU",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWU/info?assetclass=etf"
     },
     {
       "ticker": "EWC",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWC/info?assetclass=etf"
     },
     {
       "ticker": "EWA",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWA/info?assetclass=etf"
     },
     {
       "ticker": "EEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EEM/info?assetclass=etf"
     },
     {
       "ticker": "IEMG",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/IEMG/info?assetclass=etf"
     },
     {
       "ticker": "VXUS",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/VXUS/info?assetclass=etf"
     },
     {
       "ticker": "IXUS",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/IXUS/info?assetclass=etf"
     },
     {
       "ticker": "ACWX",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/ACWX/info?assetclass=etf"
     },
     {
       "ticker": "EFV",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EFV/info?assetclass=etf"
     },
     {
       "ticker": "EWY",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWY/info?assetclass=etf"
     },
     {
       "ticker": "EWT",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWT/info?assetclass=etf"
     },
     {
+      "ticker": "EWZ",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/EWZ/info?assetclass=etf"
+    },
+    {
       "ticker": "EWW",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWW/info?assetclass=etf"
     },
     {
+      "ticker": "INDA",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/INDA/info?assetclass=etf"
+    },
+    {
       "ticker": "FXI",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/FXI/info?assetclass=etf"
     },
     {
+      "ticker": "MCHI",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/MCHI/info?assetclass=etf"
+    },
+    {
       "ticker": "SPEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/SPEM/info?assetclass=etf"
     },
     {
       "ticker": "SCHE",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/SCHE/info?assetclass=etf"
     },
     {
       "ticker": "AVDE",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/AVDE/info?assetclass=etf"
     },
     {
       "ticker": "AVEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/AVEM/info?assetclass=etf"
     },
     {
       "ticker": "EWI",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWI/info?assetclass=etf"
     },
     {
       "ticker": "EWL",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWL/info?assetclass=etf"
     },
     {
       "ticker": "EWN",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWN/info?assetclass=etf"
     },
     {
       "ticker": "EWP",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWP/info?assetclass=etf"
     },
     {
       "ticker": "EZA",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EZA/info?assetclass=etf"
     }
   ],
@@ -2967,43 +3002,43 @@
       "path": "research_metrics_us_01.json",
       "segment": "US",
       "count": 150,
-      "sha256": "7ab84eead0b97c26b8229a02329f485c575b303b3c65b4f946f60c82c4b0c74a"
+      "sha256": "51957f0dcc002c2de200f91ad027935acaa8ad15f27c836be9bdc1e30a4990eb"
     },
     {
       "path": "research_metrics_us_02.json",
       "segment": "US",
       "count": 150,
-      "sha256": "eb09610309e2a246f3e5f01f9123f20c86e834ee6f22df6b5a42d1d966c14b04"
+      "sha256": "8ef8f964dae4ad8031aae896463fcd0b9b50f676fab0058954b8a157f7a2f426"
     },
     {
       "path": "research_metrics_us_03.json",
       "segment": "US",
       "count": 150,
-      "sha256": "d95ce85411b3de7f590c50cd72ffa6c36b58ad7e86e7c751d314d5114a8ca4b1"
+      "sha256": "4657f415c2f011c26892d5bec19b257b6950a0b4b3e228de241f6889a2259073"
     },
     {
       "path": "research_metrics_us_04.json",
       "segment": "US",
       "count": 150,
-      "sha256": "17a078564dcdcd5735e300ba27f9399ed6493c305160e9e108269e2a2c714afb"
+      "sha256": "5c58e42aa398b7c52fc38e43691079ca31a727772bfda81d118f13dcd6f4bfe3"
     },
     {
       "path": "research_metrics_us_05.json",
       "segment": "US",
       "count": 4,
-      "sha256": "bb491df9781a4911c7ff6fe3296cd5efd150dd277061ad0f1d534497e6a2da52"
+      "sha256": "9a1bd5ed75c21ceda85d4156d50f965b19f8214e90a51971f9e5a4581ccd0000"
     },
     {
       "path": "research_metrics_intl_01.json",
       "segment": "INTL",
       "count": 150,
-      "sha256": "22a9e11058e291d5b62a9532beb0cd00fe1b844ccaae197ee4ff67f76253b882"
+      "sha256": "7b23bcad28af6d578a786aa873217ba2e5b3ce5f5a0deb1e0a5894b7ca58156c"
     },
     {
       "path": "research_metrics_intl_02.json",
       "segment": "INTL",
       "count": 3,
-      "sha256": "350b1af7a7cc3edd4de0ce3605949841669ea133d9080c3be281a71ee3f51c65"
+      "sha256": "1e5fa0f149ab674e9d818761c7744cd9ad1a267363c68a4099f8fac0b283a365"
     }
   ],
   "consumer_instructions": "Fetch all listed shards from GitHub main/public; verify SHA-256 and common metadata. Treat primary value-ranked 15+15 and independent 15+15 challenger queues as DISCOVERY ONLY; refresh current quote, latest quarter, normalized earnings, revisions, peers and countercase before 6+6 issuer-grade evaluation. Never infer v1.4 Opportunity Scores or tradable signals from this artifact."

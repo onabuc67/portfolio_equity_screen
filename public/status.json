@@ -1,29 +1,29 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "8052839fb87a9dccbbaa834f07e64864f9f6d0fb",
-  "run_utc": "2026-12-16T04:20:48.819325+00:00",
-  "report_date": "2026-12-15",
+  "producer_source_commit": "2e6bae1c8afa5f4e30a50ca572c86cc86e40a6d3",
+  "run_utc": "2026-12-16T19:28:09.641683+00:00",
+  "report_date": "2026-12-16",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
-      "fetched_rows": 7355,
+      "fetched_rows": 7350,
       "reported_total": null,
       "pages": 1,
       "quote_date_provenance": "Nasdaq quote/info DATE corroboration only; bulk rows have NO verified individual trade date",
       "quote_timestamp_anchors": [
         {
           "ticker": "AAPL",
-          "trade_timestamp": "Dec 15, 2026 10:53 PM ET",
-          "trade_date": "2026-12-15",
-          "price_deviation_pct": 0.424,
+          "trade_timestamp": "Dec 16, 2026 2:28 PM ET",
+          "trade_date": "2026-12-16",
+          "price_deviation_pct": 0.168,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/AAPL/info"
         },
         {
           "ticker": "JPM",
-          "trade_timestamp": "Dec 15, 2026 10:53 PM ET",
-          "trade_date": "2026-12-15",
-          "price_deviation_pct": 0.282,
+          "trade_timestamp": "Dec 16, 2026 2:28 PM ET",
+          "trade_date": "2026-12-16",
+          "price_deviation_pct": 0.382,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/JPM/info"
         }
@@ -49,16 +49,16 @@
   "coverage": {
     "US": 604,
     "INTL": 153,
-    "INTL_ETF": 24,
+    "INTL_ETF": 31,
     "US_SECTORS": 11,
     "INTL_COUNTRIES": 18,
     "issuer_facts_attempted": 903,
     "issuer_facts_with_valuation": 757,
     "etf_quotes_attempted": 31,
-    "nasdaq_quote_asof_date": "2026-12-15",
+    "nasdaq_quote_asof_date": "2026-12-16",
     "etf_quote_asof_range": [
-      "2026-12-15",
-      "2026-12-15"
+      "2026-12-16",
+      "2026-12-16"
     ],
     "US_MIDCAP": 153,
     "issuer_metrics_published": 757

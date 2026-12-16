@@ -1,30 +1,30 @@
 {
   "meta": {
     "pipeline_version": "0.4",
-    "producer_source_commit": "8052839fb87a9dccbbaa834f07e64864f9f6d0fb",
-    "run_utc": "2026-12-16T04:20:48.819325+00:00",
-    "report_date": "2026-12-15",
+    "producer_source_commit": "2e6bae1c8afa5f4e30a50ca572c86cc86e40a6d3",
+    "run_utc": "2026-12-16T19:28:09.641683+00:00",
+    "report_date": "2026-12-16",
     "provider_status": {
       "nasdaq": {
         "source": "https://api.nasdaq.com/api/screener/stocks",
-        "fetched_rows": 7355,
+        "fetched_rows": 7350,
         "reported_total": null,
         "pages": 1,
         "quote_date_provenance": "Nasdaq quote/info DATE corroboration only; bulk rows have NO verified individual trade date",
         "quote_timestamp_anchors": [
           {
             "ticker": "AAPL",
-            "trade_timestamp": "Dec 15, 2026 10:53 PM ET",
-            "trade_date": "2026-12-15",
-            "price_deviation_pct": 0.424,
+            "trade_timestamp": "Dec 16, 2026 2:28 PM ET",
+            "trade_date": "2026-12-16",
+            "price_deviation_pct": 0.168,
             "bulk_price_corrob_3pct": true,
             "source": "https://api.nasdaq.com/api/quote/AAPL/info"
           },
           {
             "ticker": "JPM",
-            "trade_timestamp": "Dec 15, 2026 10:53 PM ET",
-            "trade_date": "2026-12-15",
-            "price_deviation_pct": 0.282,
+            "trade_timestamp": "Dec 16, 2026 2:28 PM ET",
+            "trade_date": "2026-12-16",
+            "price_deviation_pct": 0.382,
             "bulk_price_corrob_3pct": true,
             "source": "https://api.nasdaq.com/api/quote/JPM/info"
           }
@@ -50,16 +50,16 @@
     "coverage": {
       "US": 604,
       "INTL": 153,
-      "INTL_ETF": 24,
+      "INTL_ETF": 31,
       "US_SECTORS": 11,
       "INTL_COUNTRIES": 18,
       "issuer_facts_attempted": 903,
       "issuer_facts_with_valuation": 757,
       "etf_quotes_attempted": 31,
-      "nasdaq_quote_asof_date": "2026-12-15",
+      "nasdaq_quote_asof_date": "2026-12-16",
       "etf_quote_asof_range": [
-        "2026-12-15",
-        "2026-12-15"
+        "2026-12-16",
+        "2026-12-16"
       ],
       "US_MIDCAP": 153,
       "issuer_metrics_published": 757
@@ -967,123 +967,158 @@
   ],
   "international_etfs": [
     {
+      "ticker": "VEA",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VEA/info?assetclass=etf"
+    },
+    {
+      "ticker": "VWO",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VWO/info?assetclass=etf"
+    },
+    {
+      "ticker": "VGK",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/VGK/info?assetclass=etf"
+    },
+    {
       "ticker": "VPL",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/VPL/info?assetclass=etf"
     },
     {
+      "ticker": "EWJ",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/EWJ/info?assetclass=etf"
+    },
+    {
       "ticker": "EWG",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWG/info?assetclass=etf"
     },
     {
       "ticker": "EWU",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWU/info?assetclass=etf"
     },
     {
       "ticker": "EWC",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWC/info?assetclass=etf"
     },
     {
       "ticker": "EWA",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWA/info?assetclass=etf"
     },
     {
       "ticker": "EEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EEM/info?assetclass=etf"
     },
     {
       "ticker": "IEMG",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/IEMG/info?assetclass=etf"
     },
     {
       "ticker": "VXUS",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/VXUS/info?assetclass=etf"
     },
     {
       "ticker": "IXUS",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/IXUS/info?assetclass=etf"
     },
     {
       "ticker": "ACWX",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/ACWX/info?assetclass=etf"
     },
     {
       "ticker": "EFV",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EFV/info?assetclass=etf"
     },
     {
       "ticker": "EWY",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWY/info?assetclass=etf"
     },
     {
       "ticker": "EWT",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWT/info?assetclass=etf"
     },
     {
+      "ticker": "EWZ",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/EWZ/info?assetclass=etf"
+    },
+    {
       "ticker": "EWW",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWW/info?assetclass=etf"
     },
     {
+      "ticker": "INDA",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/INDA/info?assetclass=etf"
+    },
+    {
       "ticker": "FXI",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/FXI/info?assetclass=etf"
     },
     {
+      "ticker": "MCHI",
+      "quote_asof_date": "2026-12-16",
+      "source_url": "https://api.nasdaq.com/api/quote/MCHI/info?assetclass=etf"
+    },
+    {
       "ticker": "SPEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/SPEM/info?assetclass=etf"
     },
     {
       "ticker": "SCHE",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/SCHE/info?assetclass=etf"
     },
     {
       "ticker": "AVDE",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/AVDE/info?assetclass=etf"
     },
     {
       "ticker": "AVEM",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/AVEM/info?assetclass=etf"
     },
     {
       "ticker": "EWI",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWI/info?assetclass=etf"
     },
     {
       "ticker": "EWL",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWL/info?assetclass=etf"
     },
     {
       "ticker": "EWN",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWN/info?assetclass=etf"
     },
     {
       "ticker": "EWP",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EWP/info?assetclass=etf"
     },
     {
       "ticker": "EZA",
-      "quote_asof_date": "2026-12-15",
+      "quote_asof_date": "2026-12-16",
       "source_url": "https://api.nasdaq.com/api/quote/EZA/info?assetclass=etf"
     }
   ],
