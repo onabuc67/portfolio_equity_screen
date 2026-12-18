@@ -1,0 +1,119 @@
+name: Nasdaq diagnostic
+on:
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: nasdaq-diagnostic
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'requests>=2.32,<3'
+      - name: Compare public market data responses
+        shell: python
+        run: |
+          import csv
+          import io
+          import os
+          import socket
+          import ssl
+          import time
+          import requests
+
+          host = "api.nasdaq.com"
+          base = "https://" + host + "/api/"
+          headers = {
+              "User-Agent": "Mozilla/5.0 (compatible; PortfolioPublicDataResearch/1.0)",
+              "Accept": "application/json,text/plain,*/*",
+              "Referer": "https://www.nasdaq.com/market-activity/stocks/screener",
+              "Origin": "https://www.nasdaq.com",
+          }
+          summary = os.environ["GITHUB_STEP_SUMMARY"]
+          def emit(line):
+              print(line, flush=True)
+              with open(summary, "a", encoding="utf-8") as out:
+                  print(line, file=out)
+
+          emit("## Nasdaq connectivity · " + time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()))
+          emit("| Test | HTTP | Headers (s) | Total (s) | Bytes decoded | Rows | Result |")
+          emit("|---|---:|---:|---:|---:|---:|---|")
+          def network(label, fn):
+              start = time.monotonic()
+              try:
+                  fn()
+                  result = "OK"
+              except OSError as exc:
+                  result = type(exc).__name__
+              emit(f"| {label} | — | — | {time.monotonic()-start:.2f} | — | — | {result} |")
+
+          def handshake():
+              with socket.create_connection((host, 443), timeout=10) as sock:
+                  with ssl.create_default_context().wrap_socket(sock, server_hostname=host):
+                      pass
+
+          network("DNS", lambda: socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM))
+          network("TCP and verified TLS", handshake)
+          stop = False
+          def probe(label, url, kind, params=None, timeout=40):
+              global stop
+              if stop and kind != "control":
+                  emit(f"| {label} | — | — | — | — | — | Skipped after access or rate limit |")
+                  return False
+              start = time.monotonic()
+              status = first = size = count = "—"
+              result = "OK"
+              try:
+                  with requests.get(url, headers={} if kind == "control" else headers,
+                                    params=params, timeout=timeout, stream=True,
+                                    allow_redirects=False) as response:
+                      status = response.status_code
+                      first = f"{time.monotonic()-start:.2f}"
+                      if kind != "control" and status in (401, 403, 429):
+                          stop = True
+                      if status != 200:
+                          result = "HTTP error or redirect"
+                      else:
+                          size = len(response.content)
+                          if kind == "control":
+                              rows = list(csv.DictReader(io.StringIO(response.text)))
+                              count = sum(bool(row.get("Symbol")) for row in rows)
+                          else:
+                              data = response.json().get("data") or {}
+                              if kind == "quote":
+                                  count = int(bool((data.get("primaryData") or {}).get("lastSalePrice")))
+                              else:
+                                  rows = (data.get("table") or {}).get("rows") or data.get("rows") or []
+                                  count = sum(bool(row.get("symbol")) for row in rows)
+                          if not count:
+                              result = "No usable records"
+              except (requests.RequestException, ValueError, AttributeError, TypeError) as exc:
+                  result = type(exc).__name__ + (" before headers" if first == "—" else " after headers")
+              emit(f"| {label} | {status} | {first} | {time.monotonic()-start:.2f} | {size} | {count} | {result} |")
+              return result == "OK"
+
+          probe("Independent S&P 500 list", "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv", "control")
+          probe("AAPL quote", base + "quote/AAPL/info", "quote", {"assetclass": "stocks"})
+          def screen(limit, timeout=40, download="true"):
+              time.sleep(2)
+              return probe(f"Limit {limit}, download {download}, {timeout}s",
+                           base + "screener/stocks", "screen",
+                           {"tableonly": "false", "download": download,
+                            "limit": str(limit), "offset": "0"}, timeout)
+
+          screen(10, download="false")
+          screen(10)
+          screen(100)
+          ok = screen(500)
+          if not ok and not stop:
+              screen(500, timeout=100)
+          emit("")
+          emit("The control checks independent public data access. Compare actual symbol counts with requested limits. A pass requires usable rows from the normal 500-limit request within the production timeout settings. This test does not validate freshness or publish data.")
+          if not ok:
+              raise SystemExit("The production request failed. See the job summary.")
