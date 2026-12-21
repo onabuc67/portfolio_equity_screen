@@ -27,10 +27,32 @@ SECTORS={'Communication Services','Consumer Discretionary','Consumer Staples','E
 
 class FetchFailure(Exception): pass
 
+class _StdlibResponse:
+    """Minimal requests-like response for hosts that stall on the requests/urllib3 client."""
+    def __init__(self,status,body,url):
+        self.status_code=status;self.content=body;self.url=url
+    @property
+    def text(self):return self.content.decode('utf-8','replace')
+    def json(self):return json.loads(self.content)
+    def raise_for_status(self):
+        if self.status_code>=400:raise requests.HTTPError(f'{self.status_code} for {self.url}')
+
+def _stdlib_get(url,params=None,headers=None,timeout=40):
+    # Nasdaq's API was observed (2026-12-21) to hang indefinitely for the requests/urllib3
+    # client while answering the Python standard-library client in under 1 s with the same URL.
+    import urllib.request,urllib.error,urllib.parse
+    full=url+('?'+urllib.parse.urlencode(params) if params else '')
+    req=urllib.request.Request(full,headers={'User-Agent':'PortfolioPublicDataResearch/1.0','Accept':'application/json'})
+    try:
+        with urllib.request.urlopen(req,timeout=timeout) as r:return _StdlibResponse(r.status,r.read(),full)
+    except urllib.error.HTTPError as e:return _StdlibResponse(e.code,e.read() or b'',full)
+    except (urllib.error.URLError,TimeoutError,OSError) as e:raise requests.ConnectionError(str(e)) from e
+
 def fetch(session,url,params=None,headers=None,tries=3,timeout=40):
     for attempt in range(tries):
         try:
-            r=session.get(url,params=params,headers=headers,timeout=timeout)
+            if url.startswith('https://api.nasdaq.com/'):r=_stdlib_get(url,params=params,headers=headers,timeout=timeout)
+            else:r=session.get(url,params=params,headers=headers,timeout=timeout)
             if r.status_code in (429,500,502,503,504):
                 if attempt<tries-1:
                     time.sleep(min(6,1.5*(attempt+1)));continue
