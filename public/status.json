@@ -1,8 +1,8 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "d9a7314afbb2b6876588a09192ab4eb5336cb647",
-  "run_utc": "2026-12-25T02:32:40.542803+00:00",
-  "report_date": "2026-12-24",
+  "producer_source_commit": "3f971d1d82e68b0927d43c61ab4c014c20d13444",
+  "run_utc": "2026-12-25T06:21:15.756925+00:00",
+  "report_date": "2026-12-25",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
