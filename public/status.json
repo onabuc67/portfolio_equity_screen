@@ -1,29 +1,29 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "311c0e053e7ab043b8a15d21b71811227fba48ba",
-  "run_utc": "2026-12-21T20:15:37.801491+00:00",
-  "report_date": "2026-12-21",
+  "producer_source_commit": "d9a7314afbb2b6876588a09192ab4eb5336cb647",
+  "run_utc": "2026-12-25T02:32:40.542803+00:00",
+  "report_date": "2026-12-24",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
-      "fetched_rows": 7092,
+      "fetched_rows": 6942,
       "reported_total": null,
       "pages": 1,
       "quote_date_provenance": "Nasdaq quote/info DATE corroboration only; bulk rows have NO verified individual trade date",
       "quote_timestamp_anchors": [
         {
           "ticker": "AAPL",
-          "trade_timestamp": "Dec 21, 2026 3:15 PM ET",
-          "trade_date": "2026-12-21",
-          "price_deviation_pct": 1.158,
+          "trade_timestamp": "Dec 24, 2026",
+          "trade_date": "2026-12-24",
+          "price_deviation_pct": 0.0,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/AAPL/info"
         },
         {
           "ticker": "JPM",
-          "trade_timestamp": "Dec 21, 2026 3:15 PM ET",
-          "trade_date": "2026-12-21",
-          "price_deviation_pct": 0.516,
+          "trade_timestamp": "Dec 24, 2026",
+          "trade_date": "2026-12-24",
+          "price_deviation_pct": 0.0,
           "bulk_price_corrob_3pct": true,
           "source": "https://api.nasdaq.com/api/quote/JPM/info"
         }
@@ -34,34 +34,34 @@
     },
     "sp500_constituents": 503,
     "eligible_pre_sec": {
-      "us": 632,
-      "foreign": 274
+      "us": 631,
+      "foreign": 265
     },
     "issuer_errors": 2,
-    "foreign_candidate_pool": 274,
+    "foreign_candidate_pool": 265,
     "foreign_sec_facts_errors": 2,
-    "foreign_missing_valuation": 121,
+    "foreign_missing_valuation": 120,
     "etf_sources": {
       "Nasdaq quote/info": 31
     },
     "etf_failed_samples": []
   },
   "coverage": {
-    "US": 603,
-    "INTL": 153,
+    "US": 605,
+    "INTL": 145,
     "INTL_ETF": 31,
     "US_SECTORS": 11,
     "INTL_COUNTRIES": 18,
-    "issuer_facts_attempted": 906,
-    "issuer_facts_with_valuation": 756,
+    "issuer_facts_attempted": 896,
+    "issuer_facts_with_valuation": 750,
     "etf_quotes_attempted": 31,
-    "nasdaq_quote_asof_date": "2026-12-21",
+    "nasdaq_quote_asof_date": "2026-12-24",
     "etf_quote_asof_range": [
-      "2026-12-21",
-      "2026-12-21"
+      "2026-12-24",
+      "2026-12-24"
     ],
-    "US_MIDCAP": 152,
-    "issuer_metrics_published": 756
+    "US_MIDCAP": 154,
+    "issuer_metrics_published": 750
   },
   "status": "DATA_READY_RESEARCH_PENDING",
   "failures": [],
