@@ -1,8 +1,8 @@
 {
   "pipeline_version": "0.4",
-  "producer_source_commit": "3f971d1d82e68b0927d43c61ab4c014c20d13444",
-  "run_utc": "2026-12-25T06:21:15.756925+00:00",
-  "report_date": "2026-12-25",
+  "producer_source_commit": "7d718f939dc6eb29df598012e95329f547c58e60",
+  "run_utc": "2026-12-26T06:08:27.049462+00:00",
+  "report_date": "2026-12-26",
   "provider_status": {
     "nasdaq": {
       "source": "https://api.nasdaq.com/api/screener/stocks",
@@ -40,7 +40,7 @@
     "issuer_errors": 2,
     "foreign_candidate_pool": 265,
     "foreign_sec_facts_errors": 2,
-    "foreign_missing_valuation": 120,
+    "foreign_missing_valuation": 122,
     "etf_sources": {
       "Nasdaq quote/info": 31
     },
@@ -48,12 +48,12 @@
   },
   "coverage": {
     "US": 605,
-    "INTL": 145,
+    "INTL": 143,
     "INTL_ETF": 31,
     "US_SECTORS": 11,
     "INTL_COUNTRIES": 18,
     "issuer_facts_attempted": 896,
-    "issuer_facts_with_valuation": 750,
+    "issuer_facts_with_valuation": 748,
     "etf_quotes_attempted": 31,
     "nasdaq_quote_asof_date": "2026-12-24",
     "etf_quote_asof_range": [
@@ -61,7 +61,7 @@
       "2026-12-24"
     ],
     "US_MIDCAP": 154,
-    "issuer_metrics_published": 750
+    "issuer_metrics_published": 748
   },
   "status": "DATA_READY_RESEARCH_PENDING",
   "failures": [],
