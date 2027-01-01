@@ -1,9 +1,9 @@
 {
   "meta": {
     "pipeline_version": "0.4",
-    "producer_source_commit": "ed28f3eb6da4377f3f2e5eeb8b0a2d2966c0ba3c",
-    "run_utc": "2027-01-01T02:43:28.576192+00:00",
-    "report_date": "2026-12-31",
+    "producer_source_commit": "508d47de6b6bd72585819c19f20e55065e69c7e4",
+    "run_utc": "2027-01-01T07:09:15.465157+00:00",
+    "report_date": "2027-01-01",
     "provider_status": {
       "nasdaq": {
         "source": "https://api.nasdaq.com/api/screener/stocks",
@@ -16,7 +16,7 @@
             "ticker": "AAPL",
             "trade_timestamp": "Dec 31, 2026",
             "trade_date": "2026-12-31",
-            "price_deviation_pct": 0.145,
+            "price_deviation_pct": 0.0,
             "bulk_price_corrob_3pct": true,
             "source": "https://api.nasdaq.com/api/quote/AAPL/info"
           },
@@ -48,21 +48,21 @@
       "etf_failed_samples": []
     },
     "coverage": {
-      "US": 605,
+      "US": 604,
       "INTL": 145,
       "INTL_ETF": 31,
       "US_SECTORS": 11,
       "INTL_COUNTRIES": 16,
       "issuer_facts_attempted": 906,
-      "issuer_facts_with_valuation": 750,
+      "issuer_facts_with_valuation": 749,
       "etf_quotes_attempted": 31,
       "nasdaq_quote_asof_date": "2026-12-31",
       "etf_quote_asof_range": [
         "2026-12-31",
         "2026-12-31"
       ],
-      "US_MIDCAP": 154,
-      "issuer_metrics_published": 750
+      "US_MIDCAP": 153,
+      "issuer_metrics_published": 749
     },
     "status": "DATA_READY_RESEARCH_PENDING",
     "failures": [],

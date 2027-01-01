@@ -1,26 +1,26 @@
 {
   "schema_version": "1.1-index",
   "meta": {
-    "run_utc": "2027-01-01T02:43:28.576192+00:00",
-    "producer_source_commit": "ed28f3eb6da4377f3f2e5eeb8b0a2d2966c0ba3c",
-    "report_date": "2026-12-31",
+    "run_utc": "2027-01-01T07:09:15.465157+00:00",
+    "producer_source_commit": "508d47de6b6bd72585819c19f20e55065e69c7e4",
+    "report_date": "2027-01-01",
     "status": "DATA_READY_RESEARCH_PENDING",
     "coverage": {
-      "US": 605,
+      "US": 604,
       "INTL": 145,
       "INTL_ETF": 31,
       "US_SECTORS": 11,
       "INTL_COUNTRIES": 16,
       "issuer_facts_attempted": 906,
-      "issuer_facts_with_valuation": 750,
+      "issuer_facts_with_valuation": 749,
       "etf_quotes_attempted": 31,
       "nasdaq_quote_asof_date": "2026-12-31",
       "etf_quote_asof_range": [
         "2026-12-31",
         "2026-12-31"
       ],
-      "US_MIDCAP": 154,
-      "issuer_metrics_published": 750
+      "US_MIDCAP": 153,
+      "issuer_metrics_published": 749
     }
   },
   "provenance": {
@@ -37,9 +37,9 @@
     "no_canonical_scores": true
   },
   "audit": {
-    "issuer_metrics_published": 750,
-    "us_metrics_published": 605,
-    "us_midcap_metrics_published": 154,
+    "issuer_metrics_published": 749,
+    "us_metrics_published": 604,
+    "us_midcap_metrics_published": 153,
     "foreign_metrics_published": 145,
     "owner_cash_proxy_computable": 399,
     "us_preliminary_queue": 15,
@@ -2995,43 +2995,43 @@
     "Reconcile leverage, funding, peers, forward return, catalysts and risks",
     "Apply frozen six-factor scoring and vetoes only with complete evidence"
   ],
-  "issuer_metrics_total": 750,
+  "issuer_metrics_total": 749,
   "issuer_metrics_manifest": [
     {
       "path": "research_metrics_us_01.json",
       "segment": "US",
       "count": 150,
-      "sha256": "0d43f54fbfa0974e27ca91301569950b26c8d8d4d448d2174340ebc30bbb7a29"
+      "sha256": "4103b81a425c6e4dc4274a69b7b3de67847af4256235c9280b70a1e797538f2c"
     },
     {
       "path": "research_metrics_us_02.json",
       "segment": "US",
       "count": 150,
-      "sha256": "1b592a48b12111109ddf5d409dcd2f97a31a2277a9431a7961892b1347e67035"
+      "sha256": "c6284b69af44441c3cc454db342194008e34838a560ebf039796a28cf793c1ee"
     },
     {
       "path": "research_metrics_us_03.json",
       "segment": "US",
       "count": 150,
-      "sha256": "69634b7a10c7020a3ebbbe83fef66bec6f782bcb291cefb88e5799b487378814"
+      "sha256": "548edcd59800eb13e56ad687236eb9fecd06208f77d597cf594004fc4d493107"
     },
     {
       "path": "research_metrics_us_04.json",
       "segment": "US",
       "count": 150,
-      "sha256": "4e9152b35cde4a50b41ba0dc1cc12d56f59efe226537f38901c7c8cfd75e2cb1"
+      "sha256": "e751603affbd237096b53f4649bc4ef32cde13e415d613e4d8c3a6f738ac8a40"
     },
     {
       "path": "research_metrics_us_05.json",
       "segment": "US",
-      "count": 5,
-      "sha256": "866bfd6f2c05ecc1145c7496f9b735505a36b69ea082419b9d2398007ebbbc3a"
+      "count": 4,
+      "sha256": "f5f1551ca5201015e70145e5dda863da180f0268f2d72bfacd95ff4838b0ab38"
     },
     {
       "path": "research_metrics_intl_01.json",
       "segment": "INTL",
       "count": 145,
-      "sha256": "856bbddd4ac999abf51111f5939164d4a0a7383ad7871b9727854563d5ca43ce"
+      "sha256": "0626e79e4c9c5b44650bad20fd3ca515a37ddf7e00fb695c99af1382ee9e07d1"
     }
   ],
   "consumer_instructions": "Fetch all listed shards from GitHub main/public; verify SHA-256 and common metadata. Treat primary value-ranked 15+15 and independent 15+15 challenger queues as DISCOVERY ONLY; refresh current quote, latest quarter, normalized earnings, revisions, peers and countercase before 6+6 issuer-grade evaluation. Never infer v1.4 Opportunity Scores or tradable signals from this artifact."
